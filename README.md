@@ -13,3 +13,11 @@
 ## Topik Pembahasan :
 - Kepuasan Pengguna Terhadap Aplikasi Chatbot AI Claude pada Lingkungan Fakultas Teknik UNTIRTA
 
+## File Kuisioner :
+https://forms.gle/APxAsEKQ5kM7VtfBA
+
+## Data Hasil Survei :
+(Survei.Claude.csv)
+
+## Source Code 
+(analisis_claude.py)
