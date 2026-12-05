@@ -1,5 +1,8 @@
-Tugas Akhir Statistika
+# Tugas Akhir Statistika
 
-Deskripsi
-
-Repository ini berisi material analisis untuk tugas akhir mata kuliah Statistika. Material mencakup kuesioner, data hasil survei, dan kode program untuk analisis data.
+## Anggota Kelompok :
+- Bima Prahasa (3337260049)
+- Daffa Aqyla Purnama (3337260083)
+- Garren Handoko(3337260121)
+- Muhammad Aidil Fitra Wijaya Kusuma (3337260125)
+- Rafi Naufal (3337260108)
