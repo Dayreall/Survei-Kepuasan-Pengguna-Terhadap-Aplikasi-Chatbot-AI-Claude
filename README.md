@@ -17,7 +17,7 @@
 https://forms.gle/APxAsEKQ5kM7VtfBA
 
 ## Data Hasil Survei :
-(Survei.Claude.csv)
+[Hasil survei](Survei.Claude.csv)
 
 ## Source Code 
-(analisis_claude.py)
+[Source Code](analisis_claude.py)
